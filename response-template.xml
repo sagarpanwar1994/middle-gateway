@@ -1,0 +1,9 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/">
+	<soapenv:Body>
+		<ProcessResponse>
+			<Status>{{status}}</Status>
+			<Message>{{message}}</Message>
+			<OriginalRequestId>{{originalPayload.requestId}}</OriginalRequestId>
+		</ProcessResponse>
+	</soapenv:Body>
+</soapenv:Envelope>
