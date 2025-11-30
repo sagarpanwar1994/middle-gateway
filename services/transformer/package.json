@@ -1,0 +1,19 @@
+{
+	"name": "transformer",
+	"version": "1.0.0",
+	"main": "dist/handler.js",
+	"scripts": {
+		"build": "tsc"
+	},
+	"dependencies": {
+		"@aws-sdk/client-dynamodb": "^3.940.0",
+		"@aws-sdk/lib-dynamodb": "^3.x",
+		"mustache": "^4.x"
+	},
+	"devDependencies": {
+		"@types/aws-lambda": "^8.x",
+		"@types/mustache": "^4.x",
+		"@types/node": "^24.10.1",
+		"typescript": "^5.x"
+	}
+}
