@@ -1,0 +1,11 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+	xmlns:ser="http://example.com/serviceA">
+	<soapenv:Header />
+	<soapenv:Body>
+		<ser:ProcessRequest>
+			<ser:CitizenId>{{citizenId}}</ser:CitizenId>
+			<ser:RequestId>{{requestId}}</ser:RequestId>
+			<ser:Payload>{{payload}}</ser:Payload>
+		</ser:ProcessRequest>
+	</soapenv:Body>
+</soapenv:Envelope>
